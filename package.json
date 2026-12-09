@@ -36,7 +36,6 @@
     "@types/jasmine": "~5.1.15",
     "@types/jasminewd2": "~2.0.13",
     "@types/node": "^22.20.5",
-    "codelyzer": "^6.0.2",
     "fs-extra": "^11.4.1",
     "git-describe": "^4.1.1",
     "istanbul-lib-instrument": "^6.0.3",
@@ -62,6 +61,23 @@
     "ngx-device-detector": {
       "@angular/common": "^22.0.0",
       "@angular/core": "^22.0.0"
+    },
+    "@angular-devkit/build-angular": {
+      "terser": "5.51.4",
+      "http-proxy-middleware": "4.2.2"
+    },
+    "selenium-webdriver": {
+      "tmp": "0.2.7",
+      "xml2js": "0.6.2"
+    },
+    "webdriver-manager": {
+      "adm-zip": "0.6.1",
+      "xml2js": "0.6.2"
+    },
+    "request": {
+      "form-data": "2.5.7",
+      "qs": "6.16.2",
+      "tough-cookie": "4.1.4"
     }
   }
 }
